@@ -1,0 +1,29 @@
+/bin/
+/build/
+/dist/
+/out/
+/tmp/
+/coverage/
+/coverage.txt
+/cover.out
+*.test
+*.out
+*.exe
+*.dll
+*.so
+*.dylib
+*.a
+*.o
+*.db
+
+# Env
+.env
+.env.*
+!.env.example
+!.env.sample
+
+.vscode/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
